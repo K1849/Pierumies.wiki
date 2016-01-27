@@ -1,1 +1,1 @@
-![]Asiakasprofiili 1
+[Asiakasprofiili 1](Asiakasprofiili 1)
