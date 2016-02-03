@@ -39,13 +39,11 @@ Sisällysluettelo ?
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Narsuman, PetCapsule Oy
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Ryhmä x
 
 ### Aikataulu
 
