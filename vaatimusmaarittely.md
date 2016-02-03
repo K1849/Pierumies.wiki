@@ -193,7 +193,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 3
 
-![Häkin liittäminen verkkoon](https://www.lucidchart.com/publicSegments/view/cdadc65f-6306-439f-8360-cdb495cc82c8/image.png)
+![Häkin liittäminen verkkoon](https://www.lucidchart.com/publicSegments/view/ca12494f-e97d-444f-8f88-4a6f17bd5f95/image.png)
 
 ## Riskit  (Risks)
 
