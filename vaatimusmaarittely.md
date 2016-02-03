@@ -8,7 +8,7 @@ tv:NarsuMan
 
 ## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 1.1
 
 ### Materiaalin luokittelu
 
@@ -16,26 +16,23 @@ Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
-
-
-
-## Sisältö
-
-Sisällysluettelo ?
+PetCapsule Oy
 
 
 ## Johdatus
 
   * Mikä on tämän dokumentin tehtävä? 
+Dokumentti on osa Ohjelmistosuunnittelu ja testaus -kurssia.
   * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+Dokumentti on tehty PetCapsule Oy:n ohjeiden mukaan.
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * Mitä määritetyltä palvelulta odotetaan?
+Korkealaatuista ja nykyaikaista lemmikin valvontaa.
+
+  * Asiakas ostaa kaupasta PetCapsule Oy:n häkin lemmikkilleen. Hän käyttää häkkiä lemmikkinsä hyvinvoinnin seuraamiseen
+poissaollessaan.
 
 ### Tilaaja
 
@@ -43,7 +40,7 @@ Sisällysluettelo ?
 
 ### Toimittaja
 
-  * Ryhmä x
+  * Ryhmä X1
 
 ### Aikataulu
 
