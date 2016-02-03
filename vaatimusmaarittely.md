@@ -82,17 +82,14 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä!
 
   * Asiakas 1, Jarno Purnu, 28, tradenomi, Muurame, asuu yksin kolmen kissa kanssa rivitalossa, mahdollinen asiakas
-  * Asiakas 2, Olga Tammimäki, 36, toimintaterapia opiskelija, asuinpaikka Petäjävesi, Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta (mahdollinen toimitila/hotelli?), mahdollinen yrittäjä
-  * Asiakas 3, Simo Selin, 55, valtiotieteen maisteri, eläinaktivisti, kaksi koiraa, viranomainen
-
   * [Asiakasprofiili 1](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-1)
-
+  * Asiakas 2, Olga Tammimäki, 36, toimintaterapia opiskelija, asuinpaikka Petäjävesi, Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta (mahdollinen toimitila/hotelli?), mahdollinen yrittäjä
   * [Asiakasprofiili 2](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-2)
-
+  * Asiakas 3, Simo Selin, 55, valtiotieteen maisteri, eläinaktivisti, kaksi koiraa, viranomainen
   * [Asiakasprofiili 3](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-3)
+
 
 
 ## Sidosryhmäkartta (Stakeholder map)
