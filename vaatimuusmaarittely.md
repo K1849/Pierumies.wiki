@@ -198,7 +198,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Häkin aktivointi](https://www.lucidchart.com/publicSegments/view/94bcc3a4-7d34-41d4-a69d-91331968c7b8/image.png)
 
 ### Käyttötapaus 3
 
