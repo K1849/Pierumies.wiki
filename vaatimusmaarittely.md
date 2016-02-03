@@ -89,9 +89,9 @@ Esimerkkejä!
   * Asiakas 3, Simo Selin, 55, valtiotieteen maisteri, eläinaktivisti, kaksi koiraa, viranomainen
 
 
-  * ![Asiakasprofiili 1](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-1)
-  * ![Asiakasprofiili 2](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-2)
-  * ![Asiakasprofiili 3](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-3)
+  * [Asiakasprofiili 1](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-1)
+  * [Asiakasprofiili 2](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-2)
+  * [Asiakasprofiili 3](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-3)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
