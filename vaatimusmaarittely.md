@@ -82,18 +82,16 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä! korvatkaa
+Esimerkkejä!
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+  * Asiakas 1, Jarno Purnu, 28, tradenomi, Muurame, asuu yksin kolmen kissa kanssa rivitalossa, mahdollinen asiakas
+  * Asiakas 2, Olga Tammimäki, 36, toimintaterapia opiskelija, asuinpaikka Petäjävesi, Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta (mahdollinen toimitila/hotelli?), mahdollinen yrittäjä
+  * Asiakas 3, Simo Selin, 55, valtiotieteen maisteri, eläinaktivisti, kaksi koiraa, viranomainen
 
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+  * ![Asiakasprofiili 1](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-1)
+  * ![Asiakasprofiili 2](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-2)
+  * ![Asiakasprofiili 3](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-3)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
