@@ -192,11 +192,11 @@ ohjelmiston osa-alueita/lohkoja?
 
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
-### Käyttötapaus 1
+### Käyttötapaus 1: Rekisteröityminen
 
-   * [Rekisteröityminen]![usecase rekisteröinti](https://www.lucidchart.com/publicSegments/view/cdadc65f-6306-439f-8360-cdb495cc82c8/image.png)
+![usecase rekisteröinti](https://www.lucidchart.com/publicSegments/view/cdadc65f-6306-439f-8360-cdb495cc82c8/image.png)
 
-### Käyttötapaus 2
+### Käyttötapaus 2: Häkin aktivoiminen
 
 ![usecase häkin aktivointi](https://www.lucidchart.com/publicSegments/view/94bcc3a4-7d34-41d4-a69d-91331968c7b8/image.png)
 
