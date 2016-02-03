@@ -79,6 +79,13 @@ Tunnistetut asiakasprofiilit
   * [Asiakas 1](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-1), Jarno Purnu, 28, tradenomi, Muurame, asuu yksin kolmen kissa kanssa rivitalossa, mahdollinen asiakas
   * [Asiakas 2](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-2), Olga Tammimäki, 36, toimintaterapia opiskelija, asuinpaikka Petäjävesi, Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta (mahdollinen toimitila/hotelli?), mahdollinen yrittäjä
   * [Asiakas 3](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-3), Simo Selin, 55, valtiotieteen maisteri, eläinaktivisti, kaksi koiraa, viranomainen
+  * [Asiakas 4](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-4), Matias Moilanen, Matias on vuoden 2014 abiturientti, hän kirjoitti M:n paperit Lyseosta, harrastaa eksoottisia eläimiä, itsellään varaani ja hämähäkki, mahdollinen asiakas
+  * [Asiakas 5](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-5), Maija Laatikka, 34, asuu Jyväskylässä, vapaa-ajallaan lenkittää naapurin koiraa, mahdollinen hoitoyrittäjä
+  * [Asiakas 6](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-6), Kalervo Pulsu, 72, metsästyskoira Keijo, Keijo on kova haukkumaan ja järsimään, Kalervolla värisokeus, mahdollinen asiakas
+  * [Asiakas 7](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-7), Mauri Sad Frog, 29, Ases of spaces-ryhmän krakkeri, jos joku maksaa tämä sammakko jaksaa, mahdollinen väärinkäyttäjä
+  * [Asiakas 8](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-8), Jamppa K. Ukka, 41, liikuntarajoittunut, 5frettiä, fretit kaipaavat hoitoa päivittäin, mahdollinen asiakas
+  * [Asiakas 9](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-9), Eliisa Avanto, 85, tykkää hoitaa elukoita, lapset tuovat usein elukat Eliisalle hoitoon, mahdollinen asiakas
+
 
 
 
