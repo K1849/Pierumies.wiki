@@ -12,7 +12,7 @@ Dokumentin versionumero X.Y
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 
