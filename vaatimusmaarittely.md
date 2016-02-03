@@ -194,7 +194,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Rekisteröityminen]![usecase rekisteröinti](https://www.lucidchart.com/publicSegments/view/cdadc65f-6306-439f-8360-cdb495cc82c8/image.png)
 
 ### Käyttötapaus 2
 
