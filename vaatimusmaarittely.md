@@ -185,7 +185,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1: Rekisteröityminen
 
-![usecase rekisteröinti](https://www.lucidchart.com/publicSegments/view/cdadc65f-6306-439f-8360-cdb495cc82c8/image.png)
+![Rekisteröityminen](https://www.lucidchart.com/publicSegments/view/c667120b-229e-4737-b104-57ee2fa728cd/image.png)
 
 ### Käyttötapaus 2: Häkin aktivoiminen
 
