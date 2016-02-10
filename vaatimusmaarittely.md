@@ -207,7 +207,6 @@ Käyttäjä rekisteröityy, eli luo tunnukset PetCapsule-sivustolle.
 
 ### Poikkeukset
  
-   * P1	
    * Jos käyttätunnus tai sähköpostiosoite ovat jo jollakin tunnuksella käytössä, pitää ne muuttaa. Sivusto ilmoittaa niistä punaisella viivalla tekstikentän alla. Rekisteröinti ei mene läpi ennen kuin vapaa nimimerkki ja sähköpostiosoite on syötetty.
 
 ### Lopputulos	
