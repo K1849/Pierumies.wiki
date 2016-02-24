@@ -11,6 +11,6 @@
 | a | b | c | d |
 | a | b | c | d |
 
-<a href="https://openclipart.org/detail/172832/farting-bum"><img src="https://openclipart.org/download/172832/assAndFart.svg" /></a>
+ href="https://openclipart.org/detail/166368/thumb-up"><img src="https://openclipart.org/download/166368/thumbUp.svg" /></a>src="https://openclipart.org/download/172832/assAndFart.svg" /></a>
 
 [Tästä toiselle sivulle](tokasivu)
