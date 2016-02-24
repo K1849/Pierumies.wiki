@@ -1,10 +1,10 @@
-# Juu ei hyvälle näytä.
-## Juu ei hyvälle näytä.
-### Juu ei hyvälle näytä.
+# Hyvältä näyttää.
+## Hyvältä näyttää.
+### Hyvältä näyttää.
 
-* Juu ei hyvälle näytä.
- * Juu ei hyvälle näytä.
-  * Juu ei hyvälle näytä.
+* Hyvältä näyttää.
+ * Hyvältä näyttää.
+  * Hyvältä näyttää.
 
 | eka | toka | kolmas | neljäs |
 |:-------:|:-------:|:-------:|:-------:|
