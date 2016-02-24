@@ -297,7 +297,11 @@ Asiakkaan häkki on nyt yhdistetty Internetiin.
 Häkin yhdistäminen Internetiin tapahtuu kerran, jos häkki pysyy paikallaan. Jos taas häkkiä liikutellaan muualle, tulee häkki liittää näissä uusissa paikoissa aina uudelleen.
 
 
+![Use case videopuhelun käynnistäminen](https://www.lucidchart.com/publicSegments/view/ff06bebf-e284-4c3a-9202-192cda499d5d/image.png)
 
+![Use case videopuhelun aikana](https://www.lucidchart.com/publicSegments/view/9e2ab87e-3aa8-47d1-a314-2124e0c7e3a2/image.png)
+
+![Use case videopuhelun päättäminen](https://www.lucidchart.com/publicSegments/view/16e61ea4-a864-462a-b7a1-0578a4413b32/image.png)
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
