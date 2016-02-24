@@ -1,1 +1,1 @@
-![Ohjaus](https://www.lucidchart.com/publicSegments/view/50cec948-fe87-4891-8726-9f4cf61f879f/image.png)
+![Ruokintalaite](https://www.lucidchart.com/publicSegments/view/da32be6f-1670-4fc4-ad45-3b881bb44e95/image.png)
