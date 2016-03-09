@@ -357,7 +357,7 @@ Käyttäjä on saanut aloitettua videopuhelun.
 
 Käyttäjällä on ääni/kuvayhteys lemmikkinsä häkkiin. Mahdollinen kommunikointi onnistuu.
 
----------------------------------------------------
+
 ### Käyttötapaus 6: Videopuhelun päättäminen
 
 Käyttäjä päättää lopettaa videopuhelun
