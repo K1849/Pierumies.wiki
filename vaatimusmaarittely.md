@@ -391,6 +391,7 @@ Käyttäjä on lopettanut videopuhelun.
 Videopuhelun lopettamiseen ei käyttötiheyttä voi määrittää. Toki puhelu pitää olla käynnissä että sen voi lopettaa.
 
 
+
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
