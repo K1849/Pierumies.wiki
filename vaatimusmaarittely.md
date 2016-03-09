@@ -297,11 +297,72 @@ Asiakkaan häkki on nyt yhdistetty Internetiin.
 Häkin yhdistäminen Internetiin tapahtuu kerran, jos häkki pysyy paikallaan. Jos taas häkkiä liikutellaan muualle, tulee häkki liittää näissä uusissa paikoissa aina uudelleen.
 
 
+### Käyttötapaus 4: Videopuhelun käynnistäminen
+
+Käyttäjä aloittaa videopuhelun.
+
 ![Use case videopuhelun käynnistäminen](https://www.lucidchart.com/publicSegments/view/ff06bebf-e284-4c3a-9202-192cda499d5d/image.png)
+
+###Laatija	Ville Sepponen
+
+  * 9.3.2016 / 1.00
+  * Videopuhelun aloittaminen
+	
+
+### Esitiedot/ehdot	
+
+  * Käyttäjä on mennyt PetCapsule-sivustolle, kirjautunut tunnuksillaan ja valinnut kohdan "Aloita videopuhelu".
+
+### Käyttötapauksen kuvaus
+
+  * Valittuaan "Aloita videopuhelu" sivusto yhdistää Internetin läpi omistajan häkkiin ja sen kameraan.
+
+### Poikkeukset
+ 
+   * Mikäli Internetyhteys on hidas, sivu ilmoittaa että kuva saattaa olla rakeinen/huonolaatuinen johtuen hitaasta yhteydestä. Yhteys saattaa olla myös niin hidas että yhdistäminen ei onnistu lainkaan.
+
+### Lopputulos	
+
+Käyttäjä on saanut kuvayhteyden lemmikkiinsä.
+
+### Käyttötiheys
+
+Videopuhelun tiheyteen ei ole rajoituksia. Käyttäjä voi yhdistää niin usein kun haluaa.
+
+-------------------------------------------
+
+### Käyttötapaus 5: Videopuhelun aikana
+
+Käyttäjä on saanut aloitettua videopuhelun.
 
 ![Use case videopuhelun aikana](https://www.lucidchart.com/publicSegments/view/9e2ab87e-3aa8-47d1-a314-2124e0c7e3a2/image.png)
 
+###Laatija	Ville Sepponen
+
+  * 9.3.2016 / 1.00
+  * Videopuhelun aikana
+	
+### Esitiedot/ehdot	
+
+  * Käyttäjä on aloittanut onnistuneesti videopuhelun.
+
+### Käyttötapauksen kuvaus
+
+  * Käyttäjä näkee nyt lemmikkinsä ruudulla. Käyttäjällä on myös mahdollisuus kommunikoida lemmikkinsä kanssa mikrofonin avulla
+
+### Poikkeukset
+ 
+   * Mikäli yhteyd hidastuu rajusti kesken videopuhelun, katkeaa kuva. Ruudulle myös teksti "Bufferoidaan". Kuva palaa yhteyden parantuessa. Mikäli yhteys ei parane esimerkiksi minuutin kuluessa, puhelu katkeaa. 
+
+### Lopputulos	
+
+Käyttäjällä on ääni/kuvayhteys lemmikkinsä häkkiin. Mahdollinen kommunikointi onnistuu.
+
+---------------------------------------------------
+
 ![Use case videopuhelun päättäminen](https://www.lucidchart.com/publicSegments/view/16e61ea4-a864-462a-b7a1-0578a4413b32/image.png)
+
+
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
