@@ -549,8 +549,9 @@ Komentoja voi antaa milloin vain, kunhan Internetyhteys toimii.
 
 ### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
+   * [Käyttöliittymä](https://www.fluidui.com/editor/live/preview/p_CL5tdizx0PHL0tcL4kJOd8qsXqoGtncb.1457527056224)
    * Tarvittavat tiedot prototyypin tarkasteluun
+![Kuva home sivusta](http://i.imgur.com/fTdQb5r.png)
 
 
 ## Palvelun/ohjelmiston arkkitehtuuri
