@@ -62,14 +62,15 @@ poissaollessaan.
 Sidosryhmät (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+* Asiakaspalvelija, HelpDesk Hemmo
+* Tuotteentarkistus, Turvallisuus- ja kemikaalivirasto
+* RahoittajaA, yrityksen osakas, Narsuman, osakkeen omistaja 55 %
+* RahoittajaB, Yrityksen osakas, Osuuspankki, omistaa 5 %
+* TuotantotiimiA, PetCapsulen työntekijä, Narsuman
+* SuurAsiakasA, Musti ja Mirri, jälleenmyyjä
+* SuurAsiakasB, Faunatar, jälleenmyyjä
+* Sad Frog, kiusankappale
+* vidaXL, kilpailija
 
 Tunnistetut asiakasprofiilit 
 
