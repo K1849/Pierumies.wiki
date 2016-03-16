@@ -91,7 +91,7 @@ Tunnistetut asiakasprofiilit
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](https://www.lucidchart.com/publicSegments/view/c1c1d6eb-dd13-464e-8b81-f377c612b2d9/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
