@@ -148,35 +148,27 @@ ohjelmiston osa-alueita/lohkoja?
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Selaimen avulla pystytään soittamaan videopuhelu häkkiin hyödyntäen häkin kameraa ja mikkiä.
+  * Vaatimuksia ovat toimiva verkkoyhteys, tietokone jossa päivitetty selain, aktivoitu häkki lisävarusteineen.
+  * Käyttöliittymä aukeaa PetCapsuleHubista selaimella joissa on HTML5 tuki.
+  * Testauksessa huomioitavaa: HTML5 tuki, hyvin toimiva verkkoyhteys.
 
-### Ominaisuus 2
+### Ruokintalaite
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Ruokintalaitteella voidaan ruokkia lemmikki etänä käyttämällä Hubia.
+  * Vaatii toimiakseen verkkoyhteyden sekä häkin ja siihen liitetyn ruokinta-automaatin.
+  * Käyttöliittymä aukeaa PetCapsuleHubista selaimella.
+  * Testauksessa huomioitavaa: Ruoka-annoksien syötön toimivuus.
 
-### Ominaisuus 3
+### Palveluun liittäminen
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Häkin voi liittää luomaansa tunnukseen häkin mukana tulleen koodin avulla.
+  * Vaatii verkkoyhteyden ja tunnukset.
+  * Käyttöliittymä aukeaa PetCapsuleHubista selaimella.
+  * Testauksessa huomioitavaa: -
 
-### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
 
