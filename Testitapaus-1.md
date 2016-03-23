@@ -19,7 +19,7 @@ Tarkistetaan, että palvelun kuormitusaste ei hidasta liikaa laitteen aktivointi
 ### Linkit
 
   * Vaatimus: [REQID10202] Asiakkaan tunnuksen aktivoimispyyntö palveluun saa kestää normaalisti korkeintaan (10) sekuntia   
-  * Käyttötapaus: [Käyttötapaus 2: Häkin aktivoiminen
+  * Käyttötapaus: [Käyttötapaus 2: Häkin aktivoiminen]
   * Ominaisuus: XXXXX
 
 ### Alkutilanne (Pre-state): 
