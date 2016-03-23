@@ -344,7 +344,7 @@ Käyttäjä on saanut aloitettua videopuhelun.
 
 ### Poikkeukset
  
-   * Mikäli yhteyd hidastuu rajusti kesken videopuhelun, katkeaa kuva. Ruudulle myös teksti "Bufferoidaan". Kuva palaa yhteyden parantuessa. Mikäli yhteys ei parane esimerkiksi minuutin kuluessa, puhelu katkeaa. 
+   * Mikäli yhteys hidastuu rajusti kesken videopuhelun, katkeaa kuva. Ruudulle myös teksti "Bufferoidaan". Kuva palaa yhteyden parantuessa. Mikäli yhteys ei parane esimerkiksi minuutin kuluessa, puhelu katkeaa. 
 
 ### Lopputulos	
 
