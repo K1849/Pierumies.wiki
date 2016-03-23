@@ -1,54 +1,51 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 1995
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Ville, Tatu, Jenna
+  * Testitapauksen hyväksyjä: Pierumies
+  * Luontipvm : 23.03.2016
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 23.03.2016 - Ville, Tatu, Jenna - testitapaus luotu
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Testataan kuinka hyvä internetyhteys tarvitaan sujuvan kuvan ja äänen välittämiseen.
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Yritetään löytää minimiyhteysnopeus, jolla kuva ja ääni välittyy sujuvasti
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: [] Paras videokuvan laatu voidaan saavuttaa 4mb/s yhteydellä.   
+  * Käyttötapaus: []
+  * Ominaisuus: [Videopuhelu]
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Yhteys avattu 10mb/s yhteydellä
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+Toista seuraavat testiaskeleet verkkoyhteyden nopeuksilla
+ 1. 6mb/s
+ 2. 5mb/s
+ 3. 4mb/s
+ 4. 3.5mb/s
+ 5. 3mb/s
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* esim. Videokuva ei saa pätkiä 4mb/s tai sitä paremmalla yhteydellä.
+ * *Huomioi:* esim. Alle 4mb/s yhteydellä voidaan ottaa käyttöön heikompi kuvan tarkkuus. 
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+- Videokuva toimii sujuvasti 4mb/s yhteydellä.
+- Nopeuden laskiessa 4mb/s alle, otetaan käyttöön epätarkempi kuvanlaatu.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Kuva ei pätki 4mb/s tai sitä paremmalla yhteydellä.
+FAIL Kuva pätkii 4mb/s tai sitä paremmalla yhteydellä.
