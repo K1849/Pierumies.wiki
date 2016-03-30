@@ -490,29 +490,29 @@ Komentoja voi antaa milloin vain, kunhan Internetyhteys toimii.
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Vaatii verkkoyhteyden | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia älypuhelimella | totetutus |  Tuotekehitystiimi | P3 |
-|YVA0003| Palvelun täytyy toimia tabletilla | totetuts |  Tuotekehitystiimi | P4 |
-|YVA0004| Tulee toimia yleisimmillä selaimilla | totetuts |  Tuotekehitystiimi | P3 |
-|YVA0005| Käyttäjä- ja kirjautumistietojen tulee pysyä salaisina | totetutus |  Tuotekehitystiimi | P3 |
+|YVA0002| Palvelun täytyy toimia älypuhelimella | toteutus |  Tuotekehitystiimi | P3 |
+|YVA0003| Palvelun täytyy toimia tabletilla | toteutus |  Tuotekehitystiimi | P4 |
+|YVA0004| Tulee toimia yleisimmillä selaimilla | toteutus |  Tuotekehitystiimi | P3 |
+|YVA0005| Käyttäjä- ja kirjautumistietojen tulee pysyä salaisina | toteutus |  Tuotekehitystiimi | P1 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001|  | Käyttäjä voi palauttaa salasanansa sähköpostiinsa | Tuotekehitystiimi  | P1 |
+|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  Jenna | P5 |
+|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  Tuotekehitystiimi  | P4 |
+
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
+|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | Jenna | P1 |
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
 |VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
 
