@@ -55,12 +55,6 @@ poissaollessaan.
 
 ### Sidosryhmät (Stakeholders)
 
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-
-Sidosryhmät (esimerkkejä)
-
 * [Linkki sidosryhmän omaan sivuun]()
 * Asiakaspalvelija, HelpDesk Hemmo
 * Tuotteentarkistus, Turvallisuus- ja kemikaalivirasto
