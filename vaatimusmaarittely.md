@@ -66,7 +66,6 @@ poissaollessaan.
 * Sad Frog, kiusankappale
 * vidaXL, kilpailija
 
-Tunnistetut asiakasprofiilit 
 
 ## Asiakasprofiilit (Customer Profiles)
 
