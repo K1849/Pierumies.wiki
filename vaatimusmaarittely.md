@@ -138,10 +138,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
 ### Videopuhelu
 
   * Selaimen avulla pystytään soittamaan videopuhelu häkkiin hyödyntäen häkin kameraa ja mikkiä.
@@ -165,10 +161,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 
 ## Käyttötapaukset
-
-### Tärkeimmät käyttötapaukset kuvana
-
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
 ### Käyttötapaus 1: Rekisteröityminen
 
@@ -351,7 +343,7 @@ Käyttäjä päättää lopettaa videopuhelun
 
 ![Use case videopuhelun päättäminen](https://www.lucidchart.com/publicSegments/view/16e61ea4-a864-462a-b7a1-0578a4413b32/image.png)
 
-###Laatija	Ville Sepponen
+###Laatija Ville Sepponen
 
   * 9.3.2016 / 1.00
   * Videopuhelun päättäminen
@@ -382,7 +374,7 @@ Videopuhelun lopettamiseen ei käyttötiheyttä voi määrittää. Toki puhelu p
 
 ![Lisälaitteen asentaminen](https://www.lucidchart.com/publicSegments/view/803578d9-de11-49cb-8201-de68eace768a/image.png)
 
-###Laatija	Jennä Närhi
+###Laatija	Jenna Närhi
 
   * 24.2.2016 / 1.0
   * PetCapsule-lisälaitteen asentaminen
