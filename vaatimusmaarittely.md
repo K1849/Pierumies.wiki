@@ -89,11 +89,6 @@ poissaollessaan.
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
-![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
-
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
 
 ## Palvelun osa-aluejako (Service Domain areas)
@@ -102,37 +97,33 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+  * Työpöytäversio  
 
 ohjelmiston osa-alueita/lohkoja?
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Hallintapaneeli
+  * Käyttöliittymä
+  * Autentikointi
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku käytöönotto
 
 * lorem ipsum
-* Blue Print-kuva ?
+* [Käyttöönotto](https://www.lucidchart.com/publicSegments/view/f2c5949e-c8ff-4de9-8940-c41f69c5c649/image.png)
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku Ruokintalaitteen ohjaus asikasprofiilin 2 käytöstä.
 
 * lorem ipsum
-* Blue Print-kuva ?
+* [Ruokintalaitteen ohjaus](https://www.lucidchart.com/publicSegments/view/da32be6f-1670-4fc4-ad45-3b881bb44e95/image.png)
+
+### Asiakaspolku videopuhelu [asiakasprofiili_3] näkökulmasta
+
+* lorem ipsum
+* [Videopuhelu](https://www.lucidchart.com/publicSegments/view/d5b712ea-7940-43e9-9c66-676e0a884997/image.png)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
