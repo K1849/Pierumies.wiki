@@ -473,25 +473,27 @@ Komentoja voi antaa milloin vain, kunhan Internetyhteys toimii.
 ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
+ 
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
 |RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
+|RISK003| Heikon verkkoyhteyden vaikutus videopuhelun käyttöön | Toiminnnallinen | - | P3 |
+|RISK004| Hakkeri voi kaapata käyttäjätunnuksia | Toiminnnallinen | - | P1 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 ## Yleiset vaatimukset (Functional Requirements)
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+|YVA0001| Vaatii verkkoyhteyden | Tekninen | "ASAP"-tuotantotiimi | P1 |
+|YVA0002| Palvelun täytyy toimia älypuhelimella | totetutus |  Tuotekehitystiimi | P3 |
+|YVA0003| Palvelun täytyy toimia tabletilla | totetuts |  Tuotekehitystiimi | P4 |
+|YVA0004| Tulee toimia yleisimmillä selaimilla | totetuts |  Tuotekehitystiimi | P3 |
+|YVA0005| Käyttäjä- ja kirjautumistietojen tulee pysyä salaisina | totetutus |  Tuotekehitystiimi | P3 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
