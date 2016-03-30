@@ -493,13 +493,12 @@ Komentoja voi antaa milloin vain, kunhan Internetyhteys toimii.
 |YVA0002| Palvelun täytyy toimia älypuhelimella | toteutus |  Tuotekehitystiimi | P3 |
 |YVA0003| Palvelun täytyy toimia tabletilla | toteutus |  Tuotekehitystiimi | P4 |
 |YVA0004| Tulee toimia yleisimmillä selaimilla | toteutus |  Tuotekehitystiimi | P3 |
-|YVA0005| Käyttäjä- ja kirjautumistietojen tulee pysyä salaisina | toteutus |  Tuotekehitystiimi | P1 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Käyttäjä voi palauttaa salasanansa sähköpostiinsa | Tuotekehitystiimi  | P1 |
+|VAT0001| Käyttäjä voi palauttaa salasanansa sähköpostiinsa | Toiminnallinen | Tuotekehitystiimi  | P1 |
 |VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  Jenna | P5 |
 |VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  Tuotekehitystiimi  | P4 |
 
@@ -513,16 +512,18 @@ Komentoja voi antaa milloin vain, kunhan Internetyhteys toimii.
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | Jenna | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0202| Palvelun saatavuus on oltava 100 % | Stabiilisuus |  Tatu | P3 |
+|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P1 |
+|VAL0203| Sivuston tulee käyttää protokollaa https | Tietoturva |  "ASAP"-tuotantotiimi | P1 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 ### Käytettävyys
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
+  * On otettava toimivuus kosketusnäytöillä.
+  * Sivuston saa myös värisokeille optimoituna
+  * Häkin käytön tulee olla mahdollista myös liikuntarajoitteisten toimesta. 
+
 
 # Käyttöliittymä prototyyppi
 
@@ -533,16 +534,6 @@ Komentoja voi antaa milloin vain, kunhan Internetyhteys toimii.
    * Tarvittavat tiedot prototyypin tarkasteluun
 ![Kuva home sivusta](http://i.imgur.com/fTdQb5r.png)
 
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
-  
-
-![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
-
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
 
 
