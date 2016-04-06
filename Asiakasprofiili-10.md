@@ -1,19 +1,19 @@
 # Persoona 10
 
-![](https://openclipart.org/image/300px/svg_to_png/81991/knitting-granny.png&disposition=attachment)
+![](https://openclipart.org/image/2400px/svg_to_png/65071/manpu.png)
 
 ### Persoona
 
-Eliisa Avanto
+Keijo Viinikka
 
-Eliisa on 85-vuotias vanharouva, joka harrastaa kudontaa. Eliisa oli nuoruudessaan töissä Berliinin eläintarhassa, josta hänelle jäi into huolehtia eläimistä. Lastenlapset tuovat usein otuksiaan Eliisan luo hoitoon, koska hänelle siitä on pelkästään iloa. Lapset ovat kuitenkin hieman huolestuneita, mitä otuksille ja Eliisalle kuuluu. Eliisa itse ei perusta liian hienoista välineistä, mutta pitää esim. videopuhelua mukavana ajatuksena (kunhan hän itse saa päättää!)
+Keijo on 48-vuotias herrasmies, joka harrastaa eläimiä. Keijo on myös tekniikan kehittyessä alkanut kiinnostumaan erilaisista Internetin tuomista mahdollisuuksista ja palveluista. Keijolla ei ole muuta perhettä kuin rakas kissansa. Keijo tykkää myös minilomista esim. Euroopan isoihin kaupunkeihin.
 
-Arvo: Jänikset maailman kartalle!
+Arvo: Vaimot hankeen!
 
 ### Ryhmä/segmentti:
 
-Pet Capsule-palvelun käyttäjä ? 
+Pet Capsule-palvelun käyttäjä 
 
 ### Välineet ja vehkeet:
 
-Eliisa voi osallistua videopuheluun, kunhan se on riittävän yksinkertaista
+Keijo on tietotekniikan peruskäyttäjä.
