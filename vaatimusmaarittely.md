@@ -99,8 +99,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
-
 ### Asiakaspolku käytöönotto
 
 * Käyttäjä ottaa käyttöön PetCapsule palvelun.
