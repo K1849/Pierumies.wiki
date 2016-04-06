@@ -1,4 +1,4 @@
-![Bluuprintti](https://www.lucidchart.com/publicSegments/view/f2c5949e-c8ff-4de9-8940-c41f69c5c649/image.png)
+[Bluuprintti](https://www.lucidchart.com/publicSegments/view/f2c5949e-c8ff-4de9-8940-c41f69c5c649/image.png)
 
 # Ominaisuus: Häkin aktivointi/käyttöönotto
 
