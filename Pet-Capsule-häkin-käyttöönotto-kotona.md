@@ -3,14 +3,14 @@
 # Ominaisuus: Häkin aktivointi/käyttöönotto
 
 * Ominaisuuden vastuuhenkilö: Tatu Viitikko
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status Hyväksytty
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Tapauksessa esimerkkihenkilö Keijo ottaa PetCapsule-häkin käyttöön kotona.
 
 
-### Käyttötapaukset (Use Cases)
+### Käyttötapaukset (Use Cases) KESKEN
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
@@ -20,9 +20,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Käyttäjä haluan, että käyttöönottaminen onnistuu helposti kotona.
+* Ylläpitäjänä haluan, että tunnuspalvelin toimii moitteetomasti.
 
 ### Käyttöliittymänäkymä/mock
 
@@ -31,7 +30,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
+* Käyttäjä näkee 
 * Tervehdysviesti on pääkäyttäjän muokattavissa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
