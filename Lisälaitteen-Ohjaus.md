@@ -24,7 +24,7 @@ Käyttäjä voi käyttää ruokintalaitetta PetCapsuleHubin kautta (edellytyksen
 
 ### Käyttöliittymänäkymä
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![Mock](http://i.imgur.com/5XD1oor.jpg)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
