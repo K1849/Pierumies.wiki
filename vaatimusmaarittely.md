@@ -298,7 +298,8 @@ Käyttäjä on saanut kuvayhteyden lemmikkiinsä.
 
 Videopuhelun tiheyteen ei ole rajoituksia. Käyttäjä voi yhdistää niin usein kun haluaa.
 
-
+###UML
+![Videopuhelu](https://www.lucidchart.com/publicSegments/view/b301d134-2956-4140-933c-11495640fbb4/image.png)
 ### Käyttötapaus 5: Videopuhelun aikana
 
 Käyttäjä on saanut aloitettua videopuhelun.
