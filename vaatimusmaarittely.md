@@ -110,18 +110,18 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto
 
-* lorem ipsum
+* Käyttäjä ottaa käyttöön PetCapsule palvelun.
 * [Käyttöönotto](https://www.lucidchart.com/publicSegments/view/f2c5949e-c8ff-4de9-8940-c41f69c5c649/image.png)
 
 
-### Asiakaspolku Ruokintalaitteen ohjaus asikasprofiilin 2 käytöstä.
+### Asiakaspolku Ruokintalaitteen ohjaus.
 
-* lorem ipsum
+* Käyttäjä ohjaa etänä ruokintalaitetta PetCapsuleHubin avulla.
 * [Ruokintalaitteen ohjaus](https://www.lucidchart.com/publicSegments/view/da32be6f-1670-4fc4-ad45-3b881bb44e95/image.png)
 
 ### Asiakaspolku videopuhelu [asiakasprofiili_3] näkökulmasta
 
-* lorem ipsum
+* Käyttäjä soittaa lemmikilleen PetCapsuleHubin avulla.
 * [Videopuhelu](https://www.lucidchart.com/publicSegments/view/d5b712ea-7940-43e9-9c66-676e0a884997/image.png)
 
 
