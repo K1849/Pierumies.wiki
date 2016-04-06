@@ -14,15 +14,12 @@ PetCapsule Oy
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-Dokumentti on osa Ohjelmistosuunnittelu ja testaus -kurssia.
-  * Mihin se liittyy ? 
-Dokumentti on tehty PetCapsule Oy:n ohjeiden mukaan.
+  * Dokumentti on osa Ohjelmistosuunnittelu ja testaus -kurssia.
+  * Dokumentti on tehty PetCapsule Oy:n ohjeiden mukaan.
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan?
-Korkealaatuista ja nykyaikaista lemmikin valvontaa.
+  * Palvelulta odotetaan korkealaatuista ja nykyaikaista lemmikin valvontaa.
 
   * Asiakas ostaa kaupasta PetCapsule Oy:n häkin lemmikkilleen. Hän käyttää häkkiä lemmikkinsä hyvinvoinnin seuraamiseen
 poissaollessaan.
