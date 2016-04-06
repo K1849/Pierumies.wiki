@@ -31,33 +31,22 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee 
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Asiakaspalvelun puh.numero näkyvissä koko käyttöönoton ajan
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Internet-yhteys
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Status/Aikataulu/Roadmap
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty | x |
 
 
-
-
-
-[Kuinka monta samanaikaista palveluun liittämistä palvelin kestää?](https://github.com/K1849/Pierumies/wiki/Testitapaus-1)
