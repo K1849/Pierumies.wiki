@@ -7,7 +7,7 @@
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Käyttäjä voi käyttää ruokintalaitetta PetCapsuleHubin kautta (edellytyksenä toimivat tunnukset ja aktivoitu häkki). 
 
 
 ### Käyttötapaukset
@@ -50,7 +50,7 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty | - |
 
 
 
