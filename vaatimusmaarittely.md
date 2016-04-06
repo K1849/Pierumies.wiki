@@ -266,7 +266,8 @@ Häkin yhdistäminen Internetiin tapahtuu kerran, jos häkki pysyy paikallaan. J
 
 ###UML
 ![UML](https://www.lucidchart.com/publicSegments/view/f97e5209-9388-4510-adc7-b2bdc3015698/image.png)
-### Käyttötapaus 4: Videopuhelun käynnistäminen
+
+### Käyttötapaus 4: [Videopuhelun käynnistäminen](Videopuhelun käynnistäminen)
 
 Käyttäjä aloittaa videopuhelun.
 
