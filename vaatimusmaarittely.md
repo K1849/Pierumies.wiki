@@ -71,6 +71,7 @@ poissaollessaan.
   * [Asiakas 7](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-7), Mauri Sad Frog, 29, Ases of spaces-ryhmän krakkeri, jos joku maksaa tämä sammakko jaksaa, mahdollinen väärinkäyttäjä
   * [Asiakas 8](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-8), Jamppa K. Ukka, 41, liikuntarajoittunut, 5frettiä, fretit kaipaavat hoitoa päivittäin, mahdollinen asiakas
   * [Asiakas 9](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-9), Eliisa Avanto, 85, tykkää hoitaa elukoita, lapset tuovat usein elukat Eliisalle hoitoon, mahdollinen asiakas
+  * [Asiakas 10](https://github.com/K1849/Pierumies/wiki/Asiakasprofiili-10)
 
 
 
