@@ -1,4 +1,4 @@
-![Videopuhelu](https://www.lucidchart.com/publicSegments/view/d5b712ea-7940-43e9-9c66-676e0a884997/image.png)
+[Videopuhelu](https://www.lucidchart.com/publicSegments/view/d5b712ea-7940-43e9-9c66-676e0a884997/image.png)
 
 # Ominaisuus: Videopuhelu
 
