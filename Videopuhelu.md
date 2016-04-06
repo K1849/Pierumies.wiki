@@ -11,8 +11,9 @@ Videopuhelu-ominaisuus tulee ilmaisena lisänä PetCapsule häkin mukana. Ominai
 
 ### Käyttötapaukset (Use Cases)
 
-* 
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use Case 1](https://github.com/K1849/Pierumies/wiki/Videopuhelun%20k%C3%A4ynnist%C3%A4minen)
+* [Use Case 2](https://github.com/K1849/Pierumies/wiki/Videopuhelun%20aikana)
+* [Use Case 3](https://github.com/K1849/Pierumies/wiki/Videopuhelun%20p%C3%A4%C3%A4tt%C3%A4minen)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
