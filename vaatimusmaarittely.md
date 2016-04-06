@@ -167,71 +167,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 8: [Häkin lisälaitteen ohjaus](Häkin lisälaitteen ohjaus)
 
-![Häkin lisälaitteen ohjaus](https://www.lucidchart.com/publicSegments/view/626aa0b3-70c3-457c-b1a4-a20a344a2857/image.png)
-
-###Laatija	Jenna Närhi
-  * 24.2.2016 / 1.0
-  * PetCapsule-lisälaitteen ohjaus
-	
-### Käyttäjäroolit
-
-  * rooli 1	käyttäjä/asiakas	
-
-### Esitiedot/ehdot	
-
-  * Käyttäjä omistaa PetCapsule-häkin, sekä jonkin lisälaitteen.
-  * Käyttäjällä on kotonaan Internetyhteys ja sisäverkko, joko langallinen tai langaton.
-
-### Käyttötapauksen kuvaus
-
-  * Käyttäjä kirjautuu hubiin/palveluun.
-  * Käyttäjä valitsee lisälaitteen jota haluaa ohjata ja antaa haluamansa komennon.
-
-### Poikkeukset
- 
-  * Internetyhteys on poikki, jolloin lisälaitetta ei voi hubin kautta ohjata.
-
-### Lopputulos	
-
-Käyttäjä on nyt saanut ohjattua haluamaansa lisälaitetta.
-
-### Käyttötiheys
-
-Lisälaitetta voi ohjata milloin haluaa, kunhan Internetyhteys toimii.
-
 ### Käyttötapaus 9: [Lisälaitteen toiminta](Lisälaitteen toiminta)
-
-![Häkin lisälaitteen toiminta](https://www.lucidchart.com/publicSegments/view/3511eaaf-2fea-4d9b-8cf0-ae7a47e4a3e7/image.png)
-
-###Laatija	Jenna Närhi
-  * 9.3.2016 / 1.0
-  * PetCapsule-häkin lisälaitteen toiminta.
-	
-### Käyttäjäroolit
-
-  * rooli 1	käyttäjä/asiakas	
-
-### Esitiedot/ehdot	
-
-  * Käyttäjä omistaa PetCapsule-häkin ja jonkin lisälaitteen.
-  * Käyttäjällä on kotonaan Internetyhteys ja sisäverkko, joko langallinen tai langaton.
-
-### Käyttötapauksen kuvaus
-
-  * Käyttäjä haluaa etänä ohjata jotakin lisälaitetta.
-  * Hän antaa jonkin käskyn hubin kautta lisälaitteelle ja käsky kulkeutuu verkon kautta laitteelle.
-
-### Poikkeukset
- 
-  *  Internetyhteys on poikki.
-
-### Lopputulos	
-
-Asiakkaan häkki saa komennon verkon kautta ja tekee työtä käskettyä.
-
-### Käyttötiheys
-
-Komentoja voi antaa milloin vain, kunhan Internetyhteys toimii.
 
 
 ## Riskit  (Risks)
