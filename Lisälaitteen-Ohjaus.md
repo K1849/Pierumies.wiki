@@ -12,8 +12,9 @@ Käyttäjä voi käyttää ruokintalaitetta PetCapsuleHubin kautta (edellytyksen
 
 ### Käyttötapaukset
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use Case 1: Lisälaitteen asentaminen](https://github.com/K1849/Pierumies/wiki/Lis%C3%A4laitteen%20asentaminen)
+* [Use Case 2: Lisälaitteen ohjaus](https://github.com/K1849/Pierumies/wiki/H%C3%A4kin%20lis%C3%A4laitteen%20ohjaus)
+* [Use Case 2: Lisälaitteen toiminta](https://github.com/K1849/Pierumies/wiki/Lis%C3%A4laitteen%20toiminta)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
