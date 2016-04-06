@@ -264,7 +264,8 @@ Asiakkaan häkki on nyt yhdistetty Internetiin.
 
 Häkin yhdistäminen Internetiin tapahtuu kerran, jos häkki pysyy paikallaan. Jos taas häkkiä liikutellaan muualle, tulee häkki liittää näissä uusissa paikoissa aina uudelleen.
 
-
+###UML
+![UML](https://www.lucidchart.com/publicSegments/view/f97e5209-9388-4510-adc7-b2bdc3015698/image.png)
 ### Käyttötapaus 4: Videopuhelun käynnistäminen
 
 Käyttäjä aloittaa videopuhelun.
