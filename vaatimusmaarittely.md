@@ -171,8 +171,6 @@ ohjelmiston osa-alueita/lohkoja?
 
 
 ## Riskit  (Risks)
-
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
  
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
