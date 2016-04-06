@@ -45,7 +45,7 @@ Videopuhelu-ominaisuus tulee ilmaisena lisänä PetCapsule häkin mukana. Ominai
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+* [Videopuhelun testitapaus](https://github.com/K1849/Pierumies/wiki/Testitapaus-2)
 
 
 ### Status/Aikataulu/Roadmap
@@ -58,4 +58,3 @@ Videopuhelu-ominaisuus tulee ilmaisena lisänä PetCapsule häkin mukana. Ominai
 
 
 
-[Testataan kuinka hyvä internetyhteys tarvitaan sujuvan kuvan ja äänen välittämiseen](https://github.com/K1849/Pierumies/wiki/Testitapaus-2)
