@@ -23,7 +23,7 @@ Videopuhelu-ominaisuus tulee ilmaisena lisänä PetCapsule häkin mukana. Ominai
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![Video](http://i.imgur.com/cg2aVDO.jpeg)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
