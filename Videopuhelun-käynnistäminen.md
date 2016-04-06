@@ -1,4 +1,4 @@
-### Käyttötapaus 1: Videopuhelun käynnistäminen
+### Käyttötapaus 4: Videopuhelun käynnistäminen
 
 Käyttäjä aloittaa videopuhelun.
 
