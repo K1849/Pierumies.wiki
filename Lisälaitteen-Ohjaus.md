@@ -7,7 +7,7 @@
 
 ### Kuvaus
 
-Käyttäjä voi käyttää ruokintalaitetta PetCapsuleHubin kautta (edellytyksenä toimivat tunnukset ja aktivoitu häkki). 
+Käyttäjä voi käyttää ruokintalaitetta PetCapsuleHubin kautta (edellytyksenä toimivat tunnukset ja aktivoitu häkki). Ruokintalaitteessa on annoslokerot, jotka täytetään omalle lemmikille sopiviksi. PetCapsuleHubista voi antaa tämän ennalta annostellun annosmäärän lemmikilleen. 
 
 
 ### Käyttötapaukset
@@ -17,7 +17,7 @@ Käyttäjä voi käyttää ruokintalaitetta PetCapsuleHubin kautta (edellytyksen
 * [Use Case 2: Lisälaitteen toiminta](https://github.com/K1849/Pierumies/wiki/Lis%C3%A4laitteen%20toiminta)
 
 
-### Alustavat käyttäjätarinat (User Storys)
+### Alustavat käyttäjätarinat
 
 * Käyttäjänä haluan, että voin nähdä ruokintahistorian
 * Käyttäjänä haluan, että ruokinnan voi ajastaa niin, ettei se ole minusta riippuvainen
@@ -29,30 +29,21 @@ Käyttäjä voi käyttää ruokintalaitetta PetCapsuleHubin kautta (edellytyksen
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee ruokintahistorian
 * Ruokinnan voi automatisoida haluamalleen aikavälille
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* Käyttäjä näkee ruokintahistorian ja jäljellä olevan annosmäärän
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
+* Ruoka-annosten koko
 
 ### Status/Aikataulu/Roadmap
 
 | Status | |
 |:----:|:----:|
 | Hyväksytty | - |
-
 
 
 
