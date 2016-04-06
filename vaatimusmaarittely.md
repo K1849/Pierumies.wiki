@@ -127,26 +127,26 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### Videopuhelu
+### [Palveluun liittäminen](https://github.com/K1849/Pierumies/wiki/Pet-Capsule-h%C3%A4kin-k%C3%A4ytt%C3%B6%C3%B6notto-kotona)
+
+  * Häkin voi liittää luomaansa tunnukseen häkin mukana tulleen koodin avulla.
+  * Vaatii verkkoyhteyden ja tunnukset.
+  * Käyttöliittymä aukeaa PetCapsuleHubista selaimella.
+  * Testauksessa huomioitavaa: -
+
+### [Videopuhelu](https://github.com/K1849/Pierumies/wiki/Videopuhelu)
 
   * Selaimen avulla pystytään soittamaan videopuhelu häkkiin hyödyntäen häkin kameraa ja mikkiä.
   * Vaatimuksia ovat toimiva verkkoyhteys, tietokone jossa päivitetty selain, aktivoitu häkki lisävarusteineen.
   * Käyttöliittymä aukeaa PetCapsuleHubista selaimella joissa on HTML5 tuki.
   * Testauksessa huomioitavaa: HTML5 tuki, hyvin toimiva verkkoyhteys.
 
-### Ruokintalaite
+### [Ruokintalaite](https://github.com/K1849/Pierumies/wiki/Lis%C3%A4laitteen-Ohjaus)
 
   * Ruokintalaitteella voidaan ruokkia lemmikki etänä käyttämällä Hubia.
   * Vaatii toimiakseen verkkoyhteyden sekä häkin ja siihen liitetyn ruokinta-automaatin.
   * Käyttöliittymä aukeaa PetCapsuleHubista selaimella.
   * Testauksessa huomioitavaa: Ruoka-annoksien syötön toimivuus.
-
-### Palveluun liittäminen
-
-  * Häkin voi liittää luomaansa tunnukseen häkin mukana tulleen koodin avulla.
-  * Vaatii verkkoyhteyden ja tunnukset.
-  * Käyttöliittymä aukeaa PetCapsuleHubista selaimella.
-  * Testauksessa huomioitavaa: -
 
 
 ## Käyttötapaukset
