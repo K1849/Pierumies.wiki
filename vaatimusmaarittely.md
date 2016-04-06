@@ -151,7 +151,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Käyttötapaukset
 
-### Käyttötapaus 1: Rekisteröityminen
+### Käyttötapaus 1: [Rekisteröityminen](Rekisteröityminen)
 
 Käyttäjä rekisteröityy, eli luo tunnukset PetCapsule-sivustolle.
 
@@ -186,7 +186,7 @@ Käyttäjä on saanut tunnukset käyttöönsä. Tunnusten luomisesta on myös l�
 Tunnukset olisi tarkoitus luoda vain kerran asiakkaan/käyttäjän eläessä. Mahdollisen salasanan unohtamisen varalle ovat muuta toiminnot. Esimerkiksi uuden salasanan lähettäminen käyttäjän tiedoissa määriteltyyn sähköpostiosoitteeseen.
 
 
-### Käyttötapaus 2: Häkin aktivoiminen
+### Käyttötapaus 2: [Häkin aktivoiminen](Häkin aktivoiminen)
 
 Käyttäjä liittää ostamansa häkin omaan PetCapsule-tunnukseen.
 
@@ -229,7 +229,7 @@ Käyttäjän ostama häkki on nyt aktivoitu ja liitetty tunnukseen. Häkin tieto
 Häkin aktivointi tapahtuu kerran.
 
 
-### Käyttötapaus 3: Häkin liittäminen verkkoon
+### Käyttötapaus 3: [Häkin liittäminen verkkoon](Häkin liittäminen verkkoon)
 
 ![Häkin liittäminen verkkoon](https://www.lucidchart.com/publicSegments/view/ca12494f-e97d-444f-8f88-4a6f17bd5f95/image.png)
 
@@ -273,38 +273,7 @@ Häkin yhdistäminen Internetiin tapahtuu kerran, jos häkki pysyy paikallaan. J
 
 ### Käyttötapaus 6: [Videopuhelun päättäminen](Videopuhelun päättäminen)
 
-Käyttäjä päättää lopettaa videopuhelun
-
-![Use case videopuhelun päättäminen](https://www.lucidchart.com/publicSegments/view/16e61ea4-a864-462a-b7a1-0578a4413b32/image.png)
-
-###Laatija Ville Sepponen
-
-  * 9.3.2016 / 1.00
-  * Videopuhelun päättäminen
-	
-
-### Esitiedot/ehdot	
-
-  * Käyttäjä on katsellut lemmikkiään videopuhelun avulla. Nyt hän haluaa lopettaa puhelun.
-
-### Käyttötapauksen kuvaus
-
-  * Haluttaessaan käyttäjä painaa ruudulla olevaa "Lopeta videopuhelu"-painiketta.
-
-### Poikkeukset
- 
-   * Videopuhelun lopettamiseen ei juuri poikkeuksia ole. Mikäli Internetyhteys toimii, reagoin "Lopeta videopuhelu"-painike. Mikäli yheyts katkeaa, loppuu puhelun näinkin.
-
-### Lopputulos	
-
-Käyttäjä on lopettanut videopuhelun.
-
-### Käyttötiheys
-
-Videopuhelun lopettamiseen ei käyttötiheyttä voi määrittää. Toki puhelu pitää olla käynnissä että sen voi lopettaa.
-
-
-### Käyttötapaus 7: Lisälaitteen asentaminen
+### Käyttötapaus 7: [Lisälaitteen asentaminen](Lisälaitteen asentaminen)
 
 ![Lisälaitteen asentaminen](https://www.lucidchart.com/publicSegments/view/803578d9-de11-49cb-8201-de68eace768a/image.png)
 
