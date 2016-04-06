@@ -18,7 +18,7 @@ Videopuhelu-ominaisuus tulee ilmaisena lisänä PetCapsule häkin mukana. Ominai
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että voin soittaa lemmikilleni koska vain.
+* Käyttäjänä haluan, että voin soittaa lemmikilleni 99% maapallon maista.
 * Ylläpitäjänä haluan, että työkalut joita käytän ovat mahdollisimman helppokäyttöisiä.
 #3
 
@@ -29,22 +29,17 @@ Videopuhelu-ominaisuus tulee ilmaisena lisänä PetCapsule häkin mukana. Ominai
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* HD-laatuinen videokuva.
+* Ääni täytyy toimia videon kanssa synkronoidusti.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Palvelun täytyy olla käytettävissä 99% ajasta.
 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* Videokuvan tulee olla sujuvaa.
 * [Videopuhelun testitapaus](https://github.com/K1849/Pierumies/wiki/Testitapaus-2)
 
 
