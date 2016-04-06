@@ -3,23 +3,22 @@
 # Ominaisuus: Videopuhelu
 
 * Ominaisuuden vastuuhenkilö: Ville Sepponen
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status (Hyväksytty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Videopuhelu-ominaisuus tulee ilmaisena lisänä PetCapsule häkin mukana. Ominaisuuden avulla siis voidaan häkin kameraa hyödyntämällä lähettää videokuvan niin, että lemmikille voidaan soittaa videopuhelu vaikka toiselta puolen maapalloa.
 
 ### Käyttötapaukset (Use Cases)
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* 
 * [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjänä haluan, että voin soittaa lemmikilleni koska vain.
+* Ylläpitäjänä haluan, että työkalut joita käytän ovat mahdollisimman helppokäyttöisiä.
 #3
 
 ### Käyttöliittymänäkymä/mock
