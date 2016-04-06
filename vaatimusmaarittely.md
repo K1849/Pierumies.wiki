@@ -55,7 +55,6 @@ poissaollessaan.
 
 ### Sidosryhmät (Stakeholders)
 
-* [Linkki sidosryhmän omaan sivuun]()
 * Asiakaspalvelija, HelpDesk Hemmo
 * Tuotteentarkistus, Turvallisuus- ja kemikaalivirasto
 * RahoittajaA, yrityksen osakas, Narsuman, osakkeen omistaja 55 %
