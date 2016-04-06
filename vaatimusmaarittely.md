@@ -116,7 +116,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### [Palveluun liittäminen](https://github.com/K1849/Pierumies/wiki/Pet-Capsule-h%C3%A4kin-k%C3%A4ytt%C3%B6%C3%B6notto-kotona)
+### [Häkin aktivointi/käyttöönotto](https://github.com/K1849/Pierumies/wiki/Pet-Capsule-h%C3%A4kin-k%C3%A4ytt%C3%B6%C3%B6notto-kotona)
 
   * Häkin voi liittää luomaansa tunnukseen häkin mukana tulleen koodin avulla.
   * Vaatii verkkoyhteyden ja tunnukset.
