@@ -18,17 +18,16 @@ Yritetään löytää minimiyhteysnopeus, jolla kuva ja ääni välittyy sujuvas
 
 ### Linkit
 
-  * Vaatimus: [] Paras videokuvan laatu voidaan saavuttaa 4mb/s yhteydellä.   
-  * Käyttötapaus: []
-  * Ominaisuus: [Videopuhelu]
-
+  * Vaatimus: Paras videokuvan laatu voidaan saavuttaa 4mb/s yhteydellä.   
+  * Käyttötapaus: [Videopuhelun aikana](https://github.com/K1849/Pierumies/wiki/Videopuhelun-aikana)
+  * Ominaisuus: [Videopuhelu](https://github.com/K1849/Pierumies/wiki/Videopuhelu)
 ### Alkutilanne (Pre-state): 
 
 Yhteys avattu 10mb/s yhteydellä
 
 ### Testiaskeleet (Test Steps)
 
-Toista seuraavat testiaskeleet verkkoyhteyden nopeuksilla
+Testissä pyöritetään videokuvaa häkistä aluksi 6mb/s yhteydellä. Häkissä liikkuu kissa. Testiä pyörittävässä tietokoneessa on kiinni yhteyden rajoitin. Yhteyttä lähdetään hidastamaan rajoittimen avulla alla olevan portaikon mukaisesti.
  1. 6mb/s
  2. 5mb/s
  3. 4mb/s
