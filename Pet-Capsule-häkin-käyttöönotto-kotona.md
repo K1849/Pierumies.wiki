@@ -10,7 +10,7 @@
 Tapauksessa esimerkkihenkilö Keijo ottaa PetCapsule-häkin käyttöön kotona.
 
 
-### Käyttötapaukset (Use Cases) KESKEN
+### Käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
